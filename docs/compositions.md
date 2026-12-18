@@ -1,8 +1,6 @@
 ## Flint Cherts
 
-Paste the "composition" for the dependency in the `sync` section of your `composition.json` file and run `flint sync`.
-
-### Arena (lang: C)
+### [Arena](https://mainak55512.github.io/flint-cherts/packages/arena/) (lang: C)
 
 An arena allocator written purely in C.
 
@@ -18,16 +16,7 @@ Or,
 flint add cherts:arena
 ```
 
-**Composition:**
-
-```json
-"arena": {
-    "version": "v0.1.1",
-    "remote": "https://github.com/mainak55512/arena"
-}
-```
-
-### CString (lang: C)
+### [CString](https://mainak55512.github.io/flint-cherts/packages/CString/) (lang: C)
 
 A String library with basic string manipulation capabilities.
 Uses arena allocator as dependency.
@@ -44,16 +33,7 @@ Or,
 flint add cherts:CString
 ```
 
-**Composition:**
-
-```json
-"CString": {
-    "version": "v0.1.1",
-    "remote": "https://github.com/mainak55512/CString"
-}
-```
-
-### Container (lang: C)
+### [Container](https://mainak55512.github.io/flint-cherts/packages/container/) (lang: C)
 
 A vector library written in pure C.
 
@@ -69,16 +49,7 @@ Or,
 flint add cherts:container
 ```
 
-**Composition:**
-
-```json
-"container": {
-    "version": "v0.2.2",
-    "remote": "https://github.com/mainak55512/container"
-}
-```
-
-### Cmap (lang: C)
+### [Cmap](https://mainak55512.github.io/flint-cherts/packages/Cmap/) (lang: C)
 
 A hashmap library written in pure C.
 Depends on arena allocator.
@@ -95,16 +66,7 @@ Or,
 flint add cherts:Cmap
 ```
 
-**Composition:**
-
-```json
-"Cmap": {
-    "version": "v0.2.0",
-    "remote": "https://github.com/mainak55512/Cmap"
-}
-```
-
-### yyjson (lang: C)
+### [yyjson](https://mainak55512.github.io/flint-cherts/packages/yyjson/) (lang: C)
 
 A json library written in pure C.
 
@@ -114,17 +76,7 @@ A json library written in pure C.
 flint add cherts:yyjson
 ```
 
-**Composition:**
-
-```json
-"yyjson": {
-    "version": "0.12.0",
-    "exclude_dirs": ["fuzz", "misc", "test"],
-    "remote": "https://github.com/ibireme/yyjson"
-}        
-```
-
-### Crow (lang: C++)
+### [Crow](https://mainak55512.github.io/flint-cherts/packages/crow/) (lang: C++)
 
 A http server library for C++ projects.
 
@@ -134,24 +86,7 @@ A http server library for C++ projects.
 flint add cherts:crow
 ```
 
-**Composition:**
-
-```json
-"Crow": {
-    "version": "unknown",
-    "flags": [
-        "-std=c++17", "-O3", "-DASIO_NO_DEPRECATED",
-        "-DCROW_ENABLE_SSL", "-DCROW_ENABLE_COMPRESSION"
-    ],
-    "lib_links": [
-        "-lpthread", "-lssl", "-lcrypto", "-lz"
-    ],
-    "exclude_dirs": ["cmake", "docs", "examples", "scripts", "tests"],
-    "remote": "https://github.com/CrowCpp/Crow"
-}
-```
-
-### Raylib (lang: C)
+### [Raylib](https://mainak55512.github.io/flint-cherts/packages/raylib/) (lang: C)
 
 A graphics simulation library.
 
@@ -164,38 +99,7 @@ x11 systems.
 flint add cherts:raylib
 ```
 
-**Composition:**
-
-```json
-"raylib": {
-    "version": "unknown",
-    "flags": [
-        "-std=c99", "-D_GNU_SOURCE", "-DGL_SILENCE_DEPRECATION=199309L",
-        "-DPLATFORM_DESKTOP_GLFW", "-DGRAPHICS_API_OPENGL_33",
-        "-DSUPPORT_MODULE_RSHAPES=1", "-DSUPPORT_MODULE_RTEXTURES=1",
-        "-DSUPPORT_MODULE_RTEXT=1", "-DSUPPORT_MODULE_RMODELS=1",
-        "-DSUPPORT_MODULE_RAUDIO=1", "-D_GLFW_X11"
-    ],
-    "lib_links": [
-        "-lGL", "-lX11", "-lXrandr", "-lXinerama", "-lXi",
-        "-lXcursor", "-lm", "-lpthread", "-ldl", "-lrt"
-    ],
-
-    "excludes": [
-        "src/rcore_desktop.c", "src/rcore_desktop_glfw.c",
-        "src/rcore_desktop_sdl.c", "src/rcore_web.c",
-        "src/rcore_android.c", "src/rcore_drm.c", "src/raylib.rc"
-    ],
-    "exclude_dirs": [
-        "examples", "projects", "tools",
-        "src/external", "src/platforms"
-    ],
-    "exclude_exception": ["src/external/glfw/include"],
-    "remote": "https://github.com/raysan5/raylib.git"
-}
-```
-
-### lua (lang: C)
+### [lua](https://mainak55512.github.io/flint-cherts/packages/lua/) (lang: C)
 
 An embeddable scripting language. This is the library version of the scripting language.
 
@@ -207,32 +111,7 @@ NOTE: the `flags` may change on the basis of environment.
 flint add cherts:lua
 ```
 
-**Composition:**
-
-```json
-"lua": {
-  "version": "v5.5.1",
-  "remote": "https://github.com/lua/lua",
-  "flags": [
-    "-std=c99", "-O2", "-Wall", "-Wextra", "-Wfatal-errors", "-Wshadow",
-    "-Wundef", "-Wwrite-strings", "-Wredundant-decls", "-Wdisabled-optimization",
-    "-Wdouble-promotion", "-Wmissing-declarations", "-Wconversion", "-Wlogical-op",
-    "-Wno-aggressive-loop-optimizations", "-Wdeclaration-after-statement",
-    "-Wmissing-prototypes", "-Wnested-externs", "-Wstrict-prototypes",
-    "-Wc++-compat", "-Wold-style-definition", "-DLUA_USE_LINUX",
-    "-fno-stack-protector", "-fno-common", "-Wl,-E"
-  ],
-  "lib_links": [
-    "-ldl", "-lm"
-  ],
-  "excludes": [
-    "lua.c", "onelua.c"
-  ],
-  "exclude_dirs": ["testes"]
-}
-```
-
-### boost/asio (lang: C++)
+### [boost/asio](https://mainak55512.github.io/flint-cherts/packages/asio/) (lang: C++)
 
 Boost.org asio module
 
@@ -242,24 +121,7 @@ Boost.org asio module
 flint add cherts:asio
 ```
 
-**Composition:**
-
-```json
-"asio": {
-  "version": "unknown",
-  "remote": "https://github.com/boostorg/asio.git",
-  "flags": [
-    "-std=c++11"
-  ],
-  "lib_links": [
-    "-lpthread"
-  ],
-  "exclude_dirs": [""],
-  "exclude_exception": ["include"]
-}
-```
-
-### boost/math (lang: C++)
+### [boost/math](https://mainak55512.github.io/flint-cherts/packages/math/) (lang: C++)
 
 Boost.org math module
 
@@ -269,22 +131,7 @@ Boost.org math module
 flint add cherts:math
 ```
 
-**Composition:**
-
-```json
-"math": {
-  "version": "unknown",
-  "remote": "https://github.com/boostorg/math.git",
-  "flags": [
-    "-std=c++14",
-    "-DBOOST_MATH_STANDALONE=1"
-  ],
-  "exclude_dirs": [""],
-  "exclude_exception": ["include"]
-}
-```
-
-### mINI (lang: C++)
+### [mINI](https://mainak55512.github.io/flint-cherts/packages/mINI/) (lang: C++)
 
 INI file reader and writer
 
@@ -294,20 +141,7 @@ INI file reader and writer
 flint add cherts:mINI
 ```
 
-**Composition:**
-
-```json
-"mINI": {
-    "version": "0.9.20",
-    "remote": "https://github.com/metayeti/mINI.git",
-    "flags": [
-        "-std=c++17"
-    ],
-    "exclude_dirs": ["tests"]
-}
-```
-
-### libsodium (lang: C)
+### [libsodium](https://mainak55512.github.io/flint-cherts/packages/libsodium/) (lang: C)
 
 A crypto library in C
 
@@ -317,25 +151,7 @@ A crypto library in C
 flint add cherts:libsodium
 ```
 
-**Composition:**
-
-```json
-"libsodium": {
-    "version": "unknown",
-    "tmpl": {
-        "SODIUM_LIBRARY_VERSION_MAJOR": "30",
-        "SODIUM_LIBRARY_VERSION_MINOR":"0",
-        "DLL_VERSION": "30",
-        "SODIUM_LIBRARY_VERSION": "30:0:0"
-    },
-    "flags": ["-w"],
-    "lib_links": ["-lpthread"],
-    "exclude_dirs": ["build", "builds", "test"],
-    "remote": "https://github.com/jedisct1/libsodium.git"
-}
-```
-
-### Mongoose (lang: C)
+### [Mongoose](https://mainak55512.github.io/flint-cherts/packages/mongoose/) (lang: C)
 
 A http library for C.
 
@@ -345,31 +161,7 @@ A http library for C.
 flint add cherts:mongoose
 ```
 
-**Composition:**
-
-```json
-"mongoose": {
-    "version": "7.23",
-    "remote": "https://github.com/cesanta/mongoose.git",
-    "hash": "02bdbb9ed6f0a8f7c42228c6e7cb35d748b60551",
-    "lib_links": [
-        "windows:-lws2_32",
-        "windows:-ladvapi32",
-        "windows:-lcrypt32"
-    ],
-    "flags": [
-        "-O3",
-        "-Wall",
-        "-DMG_TLS=MG_TLS_BUILTIN",
-        "-DMG_ENABLE_LOG=0"
-    ],
-    "exclude_dirs": [
-        "resources", "src", "test", "tutorials"
-    ]
-}
-```
-
-### libyaml(lang: C)
+### [libyaml](https://mainak55512.github.io/flint-cherts/packages/libyaml/) (lang: C)
 
 YAML library written in C
 
@@ -379,34 +171,7 @@ YAML library written in C
 flint add cherts:libyaml
 ```
 
-**Composition:**
-
-```json
-"libyaml": {
-    "version": "0.2.5",
-    "flags": [
-        "-D_POSIX_C_SOURCE=200809L",
-        "-DYAML_VERSION_MAJOR=0",
-        "-DYAML_VERSION_MINOR=2",
-        "-DYAML_VERSION_PATCH=5",
-        "'-DYAML_VERSION_STRING=\\\"0.2.5\\\"'",
-        "-DYAML_DECLARE_STATIC"
-    ],
-    "lib_links": [],
-    "excludes": [],
-    "exclude_dirs": [
-        "cmake",
-        "doc",
-        "examples",
-        "tests",
-        "win32"
-    ],
-    "exclude_exception": [],
-    "remote": "https://github.com/yaml/libyaml.git"
-}
-```
-
-### libcyaml(lang: C)
+### [libcyaml](https://mainak55512.github.io/flint-cherts/packages/libcyaml/) (lang: C)
 
 Schema based YAML library written in C
 
@@ -423,34 +188,7 @@ flint add cherts:libyaml
 flint add cherts:libcyaml
 ```
 
-**Composition:**
-
-```json
-"libcyaml": {
-    "version": "unknown",
-    "flags": [
-        "-std=c11",
-        "-O2",
-        "-DNDEBUG",
-        "-DVERSION_MAJOR=2",
-        "-DVERSION_MINOR=0",
-        "-DVERSION_PATCH=0",
-        "-DVERSION_DEVEL=1"
-    ],
-    "lib_links": [],
-    "excludes": [],
-    "exclude_dirs": [
-        "build",
-        "docs",
-        "examples",
-        "test"
-    ],
-    "exclude_exception": ["include"],
-    "remote": "https://github.com/tlsa/libcyaml.git"
-}
-```
-
-### stb(lang: C)
+### [stb](https://mainak55512.github.io/flint-cherts/packages/stb/) (lang: C)
 
 Single-file public domain (or MIT licensed) libraries for C/C++
 Included libraries: stb_image.h, stb_image_write.h, stb_image_resize2.h, stb_truetype.h, stb_rect_pack.h, stb_perlin.h, stb_voxel_render.h, stb_dxt.h, stb_easy_font.h, stb_tilemap_editor.h, stb_herringbone_wang_tile.h, stb_vorbis.c, stb_hexwave.h, stb_ds.h, stb_sprintf.h, stb_textedit.h, stb_c_lexer.h, stb_divide.h, stb_include.h, stb_leakcheck.h, stb_connected_components.h
@@ -461,17 +199,145 @@ Included libraries: stb_image.h, stb_image_write.h, stb_image_resize2.h, stb_tru
 flint add cherts:stb
 ```
 
-**Composition:**
 
-```json
-"stb": {
-    "version": "unknown",
-    "remote": "https://github.com/nothings/stb.git",
-    "lib_links": ["-lm"],
-    "exclude_dirs": [
-        "tests",
-        "deprecated",
-        "tools"
-    ]
-}
+### [cJSON](https://mainak55512.github.io/flint-cherts/packages/cJSON/) (lang: C)
+
+Ultralightweight JSON parser in ANSI C
+
+**Install with flint:**
+
+```bash
+flint add cherts:cJSON
+```
+
+
+### [parson](https://mainak55512.github.io/flint-cherts/packages/parson/) (lang: C)
+
+Lightweight JSON library written in C.
+
+**Install with flint:**
+
+```bash
+flint add cherts:parson
+```
+
+
+### [jsmn](https://mainak55512.github.io/flint-cherts/packages/jsmn/) (lang: C)
+
+JSON parser/tokenizer
+
+**Install with flint:**
+
+```bash
+flint add cherts:jsmn
+```
+
+
+### [inih](https://mainak55512.github.io/flint-cherts/packages/inih/) (lang: C)
+
+Simple .INI file parser in C, good for embedded systems
+
+**Install with flint:**
+
+```bash
+flint add cherts:inih
+```
+
+
+### [tomlc99](https://mainak55512.github.io/flint-cherts/packages/tomlc99/) (lang: C)
+
+TOML C library
+
+**Install with flint:**
+
+```bash
+flint add cherts:tomlc99
+```
+
+
+### [md4c](https://mainak55512.github.io/flint-cherts/packages/md4c/) (lang: C)
+
+Fast, compact, dependency-free Markdown parser for C.
+
+**Install with flint:**
+
+```bash
+flint add cherts:md4c
+```
+
+
+### [pugixml](https://mainak55512.github.io/flint-cherts/packages/pugixml/) (lang: C++)
+
+Light-weight, simple and fast XML parser for C++ with XPath support
+
+**Install with flint:**
+
+```bash
+flint add cherts:pugixml
+```
+
+
+### [nlohmann/json](https://mainak55512.github.io/flint-cherts/packages/json/) (lang: C++)
+
+JSON for Modern C++
+
+**Install with flint:**
+
+```bash
+flint add cherts:json
+```
+
+
+### [rapidjson](https://mainak55512.github.io/flint-cherts/packages/rapidjson/) (lang: C++)
+
+A fast JSON parser/generator for C++ with both SAX/DOM style API
+
+**Install with flint:**
+
+```bash
+flint add cherts:rapidjson
+```
+
+
+### [tomlplusplus](https://mainak55512.github.io/flint-cherts/packages/tomlplusplus/) (lang: C++)
+
+Header-only TOML config file parser and serializer for C++17.
+
+**Install with flint:**
+
+```bash
+flint add cherts:tomlplusplus
+```
+
+
+### [toml11](https://mainak55512.github.io/flint-cherts/packages/toml11/) (lang: C++)
+
+TOML for Modern C++
+
+**Install with flint:**
+
+```bash
+flint add cherts:toml11
+```
+
+
+### [glaze](https://mainak55512.github.io/flint-cherts/packages/glaze/) (lang: C++)
+
+Extremely fast, in memory, serialization, reflection, and RPC library for C++. JSON, BEVE, BSON, CBOR, CSV, JSONB, MessagePack, TOML, YAML, EETF
+
+**Install with flint:**
+
+```bash
+flint add cherts:glaze
+```
+
+
+### [rapidcsv](https://mainak55512.github.io/flint-cherts/packages/rapidcsv/) (lang: C++)
+
+C++ CSV parser library
+
+**Install with flint:**
+
+```bash
+flint add cherts:rapidcsv
 ```

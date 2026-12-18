@@ -1,0 +1,15 @@
+{
+"md4c": {
+    "version": "v0.6.0",
+    "flags": [
+        "-std=c99",
+        "-DMD4C_USE_UTF8"
+    ],
+    "exclude_dirs": [
+        "md2html",
+        "scripts",
+        "test"
+    ],
+    "remote": "https://github.com/mity/md4c.git"
+}  
+}

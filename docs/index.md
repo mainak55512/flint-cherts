@@ -140,7 +140,7 @@ Sync project dependencies (e.g. fetch/update declared libraries).
 flint sync
 ```
 
-Note: Declare the chert composition in the `dependencies` section of your `composition.json`. Example chert composition:
+Note: Declare the chert composition in the `sync` section of your `composition.json`. Example chert composition:
 
 ```json
 "arena": {

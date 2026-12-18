@@ -1,0 +1,23 @@
+{
+"cJSON": {
+    "version": "v1.7.19",
+    "flags": [
+        "-std=c89",
+        "-DCJSON_EXPORT_SYMBOLS",
+        "-DCJSON_API_VISIBILITY",
+        "unix:-fvisibility=hidden"
+    ],
+    "lib_links": [
+        "unix:-lm"
+    ],
+    "excludes": [
+        "test.c"
+    ],
+    "exclude_dirs": [
+        "tests",
+        "fuzzing",
+        "library_config"
+    ],
+    "remote": "https://github.com/DaveGamble/cJSON.git"
+}
+}

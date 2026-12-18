@@ -1,0 +1,15 @@
+{
+"rapidcsv": {
+    "version": "v9.09",
+    "flags": [
+        "-std=c++11"
+    ],
+    "exclude_dirs": [
+        "cmake",
+        "doc",
+        "examples",
+        "tests"
+    ],
+    "remote": "https://github.com/d99kris/rapidcsv.git"
+}  
+}
