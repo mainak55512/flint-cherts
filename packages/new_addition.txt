@@ -1,0 +1,13 @@
+cJSON vv
+parson vv
+jsmn vv
+inih v
+tomlc99 v
+md4c v
+pugixml v
+json v
+rapidjson v
+tomlplusplus v
+toml11 v
+glaze v
+rapidcsv v

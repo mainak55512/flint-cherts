@@ -1,0 +1,15 @@
+{
+"glaze": {
+    "version": "v9.1.0",
+    "flags": [
+        "-std=c++23"
+    ],
+    "lib_links": [],
+    "excludes": [],
+    "exclude_dirs": [
+      ""
+    ],
+    "exclude_exception": ["include"],
+    "remote": "https://github.com/stephenberry/glaze.git"
+}  
+}
