@@ -1,0 +1,27 @@
+{
+"zstd": {
+    "version": "v1.6.0",
+    "flags": [
+        "-std=c99",
+        "-DZSTD_DISABLE_ASM",
+        "-DZSTD_LEGACY_SUPPORT=0",
+        "-DZSTD_MULTITHREAD"
+    ],
+    "lib_links": [
+        "unix:-lpthread"
+    ],
+    "excludes": [
+        "lib/decompress/huf_decompress_amd64.S"
+    ],
+    "exclude_dirs": [
+      ""
+    ],
+    "exclude_exception": [
+      "lib/common",
+      "lib/compress",
+      "lib/decompress",
+      "lib"
+    ],
+    "remote": "https://github.com/meta/zstd.git"
+}  
+}
