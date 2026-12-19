@@ -1,0 +1,17 @@
+{
+"libdeflate": {
+    "version": "v1.27",
+    "flags": [
+        "-std=c11"
+    ],
+    "excludes": [
+        "lib/arm/cpu_features.c",
+        "lib/riscv/cpu_features.c"
+    ],
+    "exclude_dirs": [
+        "programs",
+        "scripts"
+    ],
+    "remote": "https://github.com/ebiggers/libdeflate.git"
+}  
+}

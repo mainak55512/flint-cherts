@@ -1,0 +1,12 @@
+{
+"parson": {
+    "version": "unknown",
+    "excludes": [
+        "tests.c"
+    ],
+    "exclude_dirs": [
+        "tests"
+    ],
+    "remote": "https://github.com/kgabis/parson.git"
+}
+}

@@ -1,0 +1,23 @@
+{
+"tomlplusplus": {
+    "version": "v3.5.1",
+    "flags": [
+        "-std=c++17"
+    ],
+    "lib_links": [],
+    "excludes": [],
+    "exclude_dirs": [
+        "benchmarks",
+        "cmake",
+        "docs",
+        "examples",
+        "fuzzing",
+        "tests",
+        "toml-test",
+        "tools",
+        "vendor"
+    ],
+    "exclude_exception": ["include"],
+    "remote": "https://github.com/marzer/tomlplusplus.git"
+}  
+}

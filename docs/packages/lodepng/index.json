@@ -1,0 +1,15 @@
+{
+"lodepng": {
+    "version": "unknown",
+    "excludes": [
+        "lodepng_benchmark.cpp",
+        "lodepng_fuzzer.cpp",
+        "lodepng_unittest.cpp",
+        "pngdetail.cpp"
+    ],
+    "exclude_dirs": [
+        "examples"
+    ],
+    "remote": "https://github.com/lvandeve/lodepng.git"
+}
+}

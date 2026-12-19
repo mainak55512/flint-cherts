@@ -341,3 +341,47 @@ C++ CSV parser library
 ```bash
 flint add cherts:rapidcsv
 ```
+
+
+### [lz4](https://mainak55512.github.io/flint-cherts/packages/lz4/) (lang: C)
+
+Extremely Fast Compression algorithm
+
+**Install with flint:**
+
+```bash
+flint add cherts:lz4
+```
+
+
+### [zstd](https://mainak55512.github.io/flint-cherts/packages/zstd/) (lang: C)
+
+Zstandard - Fast real-time compression algorithm
+
+**Install with flint:**
+
+```bash
+flint add cherts:zstd
+```
+
+
+### [libdeflate](https://mainak55512.github.io/flint-cherts/packages/libdeflate/) (lang: C, arch: x86)
+
+Heavily optimized library for DEFLATE/zlib/gzip compression and decompression
+
+**Install with flint:**
+
+```bash
+flint add cherts:libdeflate
+```
+
+
+### [lodepng](https://mainak55512.github.io/flint-cherts/packages/lodepng/) (lang: C++)
+
+PNG encoder and decoder
+
+**Install with flint:**
+
+```bash
+flint add cherts:lodepng
+```

@@ -1,0 +1,18 @@
+{
+"lz4": {
+    "version": "v1.11.1",
+    "flags": [
+        "-std=c99"
+    ],
+    "exclude_dirs": [
+        "build",
+        "contrib",
+        "doc",
+        "examples",
+        "ossfuzz",
+        "programs",
+        "tests"
+    ],
+    "remote": "https://github.com/lz4/lz4.git"
+}  
+}

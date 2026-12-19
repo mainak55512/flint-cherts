@@ -1,0 +1,15 @@
+{
+"pugixml": {
+    "version": "v1.16",
+    "flags": [],
+    "lib_links": [],
+    "excludes": [],
+    "exclude_dirs": [
+        "docs",
+        "scripts",
+        "tests"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/zeux/pugixml.git"
+}  
+}

@@ -1,0 +1,13 @@
+{
+"inih": {
+    "version": "r63",
+    "exclude_dirs": [
+        "cpp",
+        "examples",
+        "extra",
+        "fuzzing",
+        "tests"
+    ],
+    "remote": "https://github.com/benhoyt/inih.git"
+}  
+}

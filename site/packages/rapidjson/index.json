@@ -1,0 +1,10 @@
+{
+"rapidjson": {
+    "version": "v1.1.0",
+    "exclude_dirs": [
+        ""
+    ],
+    "exclude_exception": ["include"],
+    "remote": "https://github.com/Tencent/rapidjson.git"
+}  
+}
