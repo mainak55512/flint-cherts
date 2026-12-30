@@ -68,6 +68,23 @@ Or,
 flint add cherts:Cmap
 ```
 
+#### [arstd](https://mainak55512.github.io/flint-cherts/packages/arstd/) (lang: C)
+
+Type-safe generic data structures in C utilizing region-based arena allocators for deterministic lifetimes and zero heap fragmentation.
+
+**Install with flint:**
+
+```bash
+flint add https://github.com/mainak55512/arstd@v0.2.1
+```
+
+Or,
+
+```bash
+flint add cherts:arstd
+```
+
+
 #### [stb](https://mainak55512.github.io/flint-cherts/packages/stb/) (lang: C)
 
 Single-file public domain (or MIT licensed) libraries for C/C++
