@@ -1,0 +1,28 @@
+{
+  "miniaudio": {
+    "version": "0.11.26",
+    "flags": [
+        "-std=c99"
+    ],
+    "lib_links": [
+        "unix:-lpthread",
+        "unix:-lm",
+        "linux:-ldl"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "camal",
+        "data",
+        "examples",
+        "external",
+        "extras",
+        "research",
+        "resources",
+        "tests",
+        "tools",
+        "website"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/mackron/miniaudio.git"
+}
+}

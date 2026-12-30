@@ -1,0 +1,23 @@
+{
+"tinygltf": {
+    "version": "v3.1.0",
+    "flags": [
+        "-std=c11",
+        "-DTINYGLTF3_ENABLE_FS"
+    ],
+    "lib_links": [
+        "unix:-lm"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "attic",
+        "benchmark",
+        "formal",
+        "models",
+        "tests",
+        "web"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/syoyo/tinygltf.git"
+}  
+}

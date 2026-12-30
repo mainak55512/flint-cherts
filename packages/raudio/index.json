@@ -1,0 +1,28 @@
+{
+"raudio": {
+    "version": "unknown",
+    "flags": [
+        "-std=c99",
+        "-DRAUDIO_STANDALONE",
+        "-DSUPPORT_MODULE_RAUDIO"
+    ],
+    "lib_links": [
+        "linux:-lm",
+        "linux:-lpthread",
+        "linux:-ldl",
+        "windows:-lwinmm",
+        "macos:-framework CoreAudio",
+        "macos:-framework AudioToolbox",
+        "macos:-framework CoreFoundation"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "examples",
+        "logo",
+        "projects",
+        "src/external"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/raysan5/raudio.git"
+}  
+}

@@ -1,0 +1,17 @@
+{
+"entt": {
+    "version": "v4.0.0",
+    "flags": [
+        "-std=c++20"
+    ],
+    "lib_links": [],
+    "excludes": [],
+    "exclude_dirs": [
+        ""
+    ],
+    "exclude_exception": [
+        "src"
+    ],
+    "remote": "https://github.com/skypjack/entt.git"
+}  
+}

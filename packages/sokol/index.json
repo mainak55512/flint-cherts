@@ -1,0 +1,41 @@
+{
+"sokol": {
+    "version": "unknown",
+    "flags": [
+        "-std=c99",
+        "macos:-x objective-c"
+    ],
+    "lib_links": [
+        "linux:-lX11",
+        "linux:-lXi",
+        "linux:-lXcursor",
+        "linux:-lGL",
+        "linux:-ldl",
+        "linux:-lpthread",
+        "linux:-lm",
+        "linux:-lpulse-simple",
+        "linux:-lpulse",
+        "windows:-lkernel32",
+        "windows:-luser32",
+        "windows:-lshell32",
+        "windows:-lgdi32",
+        "windows:-lole32",
+        "windows:-ldxgi",
+        "windows:-ld3d11",
+        "macos:-framework Cocoa",
+        "macos:-framework QuartzCore",
+        "macos:-framework Metal",
+        "macos:-framework MetalKit",
+        "macos:-framework AudioToolbox"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "assets",
+        "bindgen",
+        "shdgen",
+        "tests"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/floooh/sokol.git"
+}  
+}

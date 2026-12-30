@@ -1,0 +1,7 @@
+{
+  "arstd": {
+    "version": "v0.2.1",
+    "exclude_dirs": ["build", "tests"],
+    "remote": "https://github.com/mainak55512/arstd"
+  }
+}
