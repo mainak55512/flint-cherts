@@ -1,0 +1,19 @@
+{
+"cglm": {
+    "version": "v0.9.7",
+    "flags": [
+        "-std=c11"
+    ],
+    "lib_links": [
+        "unix:-lm"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "docs",
+        "test",
+        "win"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/recp/cglm.git"
+}  
+}

@@ -1,0 +1,21 @@
+{
+"cute_headers": {
+    "version": "unknown",
+    "flags": [],
+    "lib_links": [
+        "unix:-lm"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "examples_cute_c2",
+        "examples_cute_gl_and_tiled_and_spritebatch",
+        "examples_cute_net",
+        "examples_cute_png",
+        "examples_cute_spritebatch",
+        "examples_cute_tls",
+        "test_cute_tiled"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/RandyGaul/cute_headers.git"
+}  
+}

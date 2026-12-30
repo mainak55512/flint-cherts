@@ -1,0 +1,24 @@
+{
+"box2d": {
+    "version": "v3.2.0",
+    "flags": [
+        "-std=c17"
+    ],
+    "lib_links": [
+        "unix:-lm",
+        "unix:-lpthread"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "api",
+        "benchmark",
+        "docs",
+        "extern",
+        "samples",
+        "shared",
+        "test"
+    ],
+    "exclude_exception": ["include"],
+    "remote": "https://github.com/erincatto/box2d.git"
+}  
+}

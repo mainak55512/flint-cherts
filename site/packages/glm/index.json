@@ -1,0 +1,19 @@
+{
+"glm": {
+    "version": "1.0.3",
+    "flags": [
+        "-std=c++17"
+    ],
+    "lib_links": [],
+    "excludes": [
+        "glm/detail/glm.cpp"
+    ],
+    "exclude_dirs": [
+        ""
+    ],
+    "exclude_exception": [
+        "glm"
+    ],
+    "remote": "https://github.com/g-truc/glm.git"
+}  
+}
