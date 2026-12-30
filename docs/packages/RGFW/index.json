@@ -1,0 +1,28 @@
+{
+"RGFW": {
+    "version": "1.8.1",
+    "flags": [
+        "-std=c99"
+    ],
+    "lib_links": [
+        "linux:-lX11",
+        "linux:-lXrandr",
+        "linux:-lGL",
+        "linux:-lm",
+        "windows:-lopengl32",
+        "windows:-lgdi32",
+        "macos:-framework Cocoa",
+        "macos:-framework OpenGL",
+        "macos:-framework IOKit"
+    ],
+    "excludes": [],
+    "exclude_dirs": [
+        "examples",
+        "tests",
+        "wasm",
+        "wayland"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/ColleagueRiley/RGFW.git"
+}
+}
