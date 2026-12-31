@@ -1,0 +1,51 @@
+{
+"imgui": {
+    "version": "v1.93.1",
+    "flags": [
+        "-std=c++11"
+    ],
+    "lib_links": [
+        "linux:-lglfw",
+        "linux:-lGL",
+        "linux:-ldl",
+        "windows:-lglfw3",
+        "windows:-lopengl32",
+        "windows:-lgdi32",
+        "macos:-lglfw",
+        "macos:-framework OpenGL",
+        "macos:-framework Cocoa",
+        "macos:-framework IOKit",
+        "macos:-framework CoreVideo"
+    ],
+    "excludes": [
+        "backends/imgui_impl_allegro5.cpp",
+        "backends/imgui_impl_android.cpp",
+        "backends/imgui_impl_dx9.cpp",
+        "backends/imgui_impl_dx10.cpp",
+        "backends/imgui_impl_dx11.cpp",
+        "backends/imgui_impl_dx12.cpp",
+        "backends/imgui_impl_glut.cpp",
+        "backends/imgui_impl_metal.mm",
+        "backends/imgui_impl_metal4.mm",
+        "backends/imgui_impl_null.cpp",
+        "backends/imgui_impl_opengl2.cpp",
+        "backends/imgui_impl_osx.mm",
+        "backends/imgui_impl_sdl2.cpp",
+        "backends/imgui_impl_sdl3.cpp",
+        "backends/imgui_impl_sdlgpu3.cpp",
+        "backends/imgui_impl_sdlrenderer2.cpp",
+        "backends/imgui_impl_sdlrenderer3.cpp",
+        "backends/imgui_impl_vulkan.cpp",
+        "backends/imgui_impl_wgpu.cpp",
+        "backends/imgui_impl_win32.cpp",
+        "backends/imgui_impl_qnx.cpp"
+    ],
+    "exclude_dirs": [
+        "docs",
+        "examples",
+        "misc"
+    ],
+    "exclude_exception": [],
+    "remote": "https://github.com/ocornut/imgui.git"
+}  
+}
